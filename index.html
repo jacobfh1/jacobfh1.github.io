@@ -1,1161 +1,590 @@
 <!DOCTYPE html>
-<html lang="en" data-theme="dark">
+<html lang="en-GB">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Jacob Fredegaard Hansen | Bioinformatician &amp; Data Science Specialist in Copenhagen</title>
-    <meta name="description" content="Jacob Fredegaard Hansen - Bioinformatician and Data Science Specialist at the University of Copenhagen. Computational protein design, drug discovery, AI-driven pharmaceutical research, and data science education leadership.">
-    <meta name="keywords" content="bioinformatician, data science, Copenhagen, computational protein design, drug discovery, pharmaceutical data science, AlphaFold, proteomics, bioinformatics, AI, machine learning, University of Copenhagen, SDU, leadership, teaching">
+    <title>Jacob Fredegaard Hansen — AI and pharmaceutical data science</title>
+    <meta name="description" content="I give talks, run workshops and moderate panels on AI in the life sciences. I help people build AI literacy and practical skills in pharmaceutical data science.">
     <meta name="author" content="Jacob Fredegaard Hansen">
     <link rel="canonical" href="https://jacobfh1.github.io/">
-    <meta name="theme-color" content="#0a0f1c" media="(prefers-color-scheme: dark)">
-    <meta name="theme-color" content="#f8fafc" media="(prefers-color-scheme: light)">
+    <meta name="color-scheme" content="light dark">
+    <meta name="theme-color" content="#fafaf8">
 
-    <!-- Open Graph / Social -->
     <meta property="og:type" content="website">
-    <meta property="og:title" content="Jacob Fredegaard Hansen | Bioinformatician &amp; Data Science Specialist">
-    <meta property="og:description" content="Bioinformatician bridging computational protein design, drug discovery, and AI-driven research. Data Science Specialist at the University of Copenhagen.">
-    <meta property="og:image" content="https://jacobfh1.github.io/assets/og-image.jpg">
-    <meta property="og:url" content="https://jacobfh1.github.io">
-    <meta property="og:locale" content="en_US">
-    <meta property="og:site_name" content="Jacob Fredegaard Hansen">
+    <meta property="og:title" content="Jacob Fredegaard Hansen">
+    <meta property="og:description" content="I give talks, run workshops and moderate panels on AI in the life sciences. I help people build AI literacy and practical skills in pharmaceutical data science.">
+    <meta property="og:image" content="https://jacobfh1.github.io/assets/social-preview.jpg">
+    <meta property="og:image:alt" content="Jacob Fredegaard Hansen, Lead of People Development and Data Science Specialist at the University of Copenhagen">
+    <meta property="og:image:width" content="1200">
+    <meta property="og:image:height" content="630">
+    <meta property="og:url" content="https://jacobfh1.github.io/">
+    <meta property="og:locale" content="en_GB">
     <meta name="twitter:card" content="summary_large_image">
-    <meta name="twitter:title" content="Jacob Fredegaard Hansen | Bioinformatician &amp; Data Science Specialist">
-    <meta name="twitter:description" content="Bioinformatician bridging computational protein design, drug discovery, and AI-driven research at the University of Copenhagen.">
-    <meta name="twitter:image" content="https://jacobfh1.github.io/assets/og-image.jpg">
 
-    <!-- Favicon & Manifest -->
     <link rel="icon" type="image/svg+xml" href="assets/favicon.svg">
     <link rel="manifest" href="site.webmanifest">
-
-    <!-- Preload critical assets -->
-    <link rel="preload" href="css/style.css" as="style">
-    <link rel="preload" href="js/main.js" as="script">
-
-    <!-- 3Dmol.js for protein viewer -->
-    <script src="https://3Dmol.org/build/3Dmol-min.js" defer></script>
-
-    <link rel="stylesheet" href="css/style.css">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&amp;family=JetBrains+Mono:wght@400;500&amp;display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:opsz,wght@14..40,400..850&amp;display=swap" rel="stylesheet">
+    <script src="js/site.js"></script>
+    <link rel="stylesheet" href="css/style.css">
 
-    <!-- Structured Data (JSON-LD) -->
     <script type="application/ld+json">
     {
         "@context": "https://schema.org",
         "@type": "Person",
         "name": "Jacob Fredegaard Hansen",
-        "url": "https://jacobfh1.github.io",
+        "url": "https://jacobfh1.github.io/",
         "image": "https://jacobfh1.github.io/assets/profile-color.jpg",
-        "jobTitle": "Data Science Specialist",
-        "worksFor": {
-            "@type": "Organization",
-            "name": "University of Copenhagen",
-            "department": "Center for Pharmaceutical Data Science Education, Department of Drug Design and Pharmacology"
-        },
-        "alumniOf": [
-            {
-                "@type": "CollegeOrUniversity",
-                "name": "University of Southern Denmark",
-                "sameAs": "https://www.sdu.dk"
-            }
-        ],
-        "knowsAbout": [
-            "Bioinformatics",
-            "Computational Protein Design",
-            "Drug Discovery",
-            "Proteomics",
-            "AlphaFold",
-            "Machine Learning",
-            "Data Science",
-            "Pharmaceutical Research",
-            "AI-driven Workflows",
-            "Structural Biology"
-        ],
+        "jobTitle": "Lead of People Development and Data Science Specialist",
+        "worksFor": { "@type": "Organization", "name": "University of Copenhagen" },
+        "alumniOf": { "@type": "CollegeOrUniversity", "name": "University of Southern Denmark" },
+        "knowsAbout": ["Data Science", "Artificial Intelligence", "Generative AI", "AI Literacy", "Bioinformatics", "Proteomics", "Teaching", "Leadership"],
+        "knowsLanguage": ["da", "en", "de"],
         "sameAs": [
             "https://github.com/jacobfh1",
             "https://linkedin.com/in/jacobfh",
-            "https://instagram.com/jacobfh",
-            "https://x.com/jacobfh",
-            "https://www.goodreads.com/user/show/160399467-jacob-hansen"
-        ],
-        "address": {
-            "@type": "PostalAddress",
-            "addressLocality": "Copenhagen",
-            "addressCountry": "DK"
-        },
-        "knowsLanguage": ["da", "en", "de"]
+            "https://jacobfh.com"
+        ]
     }
     </script>
 </head>
-<body>
-    <!-- Skip to content (accessibility) -->
-    <a href="#about" class="skip-to-content">Skip to main content</a>
+<body id="top">
+    <a class="skip" href="#main">Skip to content</a>
 
-    <!-- Scroll Progress Bar -->
-    <div class="scroll-progress" id="scroll-progress" aria-hidden="true"></div>
+    <svg class="symbols" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+        <symbol id="out" viewBox="0 0 24 24">
+            <path d="M5 19 19 5M5 5h14v14"/>
+        </symbol>
+        <symbol id="mail" viewBox="0 0 24 24">
+            <rect x="2" y="6" width="20" height="15" rx="2.5"/>
+            <path d="m3 7 9 6 9-6"/>
+            <path class="flap" d="m3 7 9 6 9-6"/>
+        </symbol>
+        <symbol id="linkedin" viewBox="0 0 24 24">
+            <path fill="currentColor" stroke="none" fill-rule="evenodd" d="M4 2h16a2 2 0 0 1 2 2v16a2 2 0 0 1-2 2H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2Zm2.9 6.1a1.65 1.65 0 1 0 0-3.3 1.65 1.65 0 1 0 0 3.3ZM5.45 19h2.9V9.5h-2.9Zm4.8 0h2.95v-4.7c0-1.25.25-2.45 1.8-2.45s1.57 1.42 1.57 2.53V19h2.95v-5.22c0-2.56-.55-4.53-3.55-4.53a3.1 3.1 0 0 0-2.8 1.55h-.04V9.5h-2.88Z"/>
+        </symbol>
+        <symbol id="github" viewBox="0 0 24 24">
+            <path fill="currentColor" stroke="none" d="M12 1.25a11 11 0 0 0-3.48 21.44c.55.1.75-.24.75-.53v-2.04c-3.06.67-3.7-1.3-3.7-1.3-.5-1.28-1.22-1.62-1.22-1.62-1-.68.08-.67.08-.67 1.1.08 1.68 1.14 1.68 1.14.99 1.69 2.58 1.2 3.2.92.1-.72.39-1.2.7-1.48-2.44-.28-5-1.22-5-5.44 0-1.2.43-2.18 1.13-2.95-.11-.28-.49-1.4.11-2.91 0 0 .92-.3 3.03 1.12a10.47 10.47 0 0 1 5.52 0c2.1-1.42 3.02-1.12 3.02-1.12.61 1.5.23 2.63.12 2.91a4.25 4.25 0 0 1 1.13 2.95c0 4.23-2.57 5.16-5.02 5.43.4.34.75 1.01.75 2.04v3.02c0 .3.2.64.76.53A11 11 0 0 0 12 1.25Z"/>
+        </symbol>
+    </svg>
 
-    <!-- Cursor Glow -->
-    <div class="cursor-glow" id="cursor-glow" aria-hidden="true"></div>
-
-    <!-- Animated background canvas -->
-    <canvas id="bg-canvas" aria-hidden="true"></canvas>
-
-    <!-- Navigation -->
-    <nav class="navbar" id="navbar">
-        <div class="nav-container">
-            <a href="#hero" class="nav-logo">JFH</a>
-            <button class="nav-toggle" id="nav-toggle" aria-label="Toggle navigation">
-                <span></span>
-                <span></span>
-                <span></span>
-            </button>
-            <ul class="nav-menu" id="nav-menu">
-                <li><a href="#about" class="nav-link">About</a></li>
-                <li><a href="#experience" class="nav-link">Experience</a></li>
-                <li><a href="#education" class="nav-link">Education</a></li>
-                <li><a href="#teaching" class="nav-link">Teaching</a></li>
-                <li><a href="#contributions" class="nav-link">Contributions</a></li>
-                <li><a href="#beyond" class="nav-link">Beyond the Lab</a></li>
-                <li><a href="#skills" class="nav-link">Skills</a></li>
-                <li><a href="#molecule" class="nav-link">3D Viewer</a></li>
-                <li><a href="#projects" class="nav-link">Projects</a></li>
-                <li><a href="#contact" class="nav-link">Contact</a></li>
-            </ul>
-            <button class="theme-toggle" id="theme-toggle" aria-label="Toggle theme">
-                <svg class="theme-icon sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="5"></circle><line x1="12" y1="1" x2="12" y2="3"></line><line x1="12" y1="21" x2="12" y2="23"></line><line x1="4.22" y1="4.22" x2="5.64" y2="5.64"></line><line x1="18.36" y1="18.36" x2="19.78" y2="19.78"></line><line x1="1" y1="12" x2="3" y2="12"></line><line x1="21" y1="12" x2="23" y2="12"></line><line x1="4.22" y1="19.78" x2="5.64" y2="18.36"></line><line x1="18.36" y1="5.64" x2="19.78" y2="4.22"></line></svg>
-                <svg class="theme-icon moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 12.79A9 9 0 1111.21 3 7 7 0 0021 12.79z"></path></svg>
-            </button>
+    <header class="topbar">
+        <div class="wrap topbar-inner">
+            <a class="mark" href="#top" aria-label="Jacob Fredegaard Hansen, back to top">JFH<span class="dot"></span></a>
+            <div class="actions">
+                <button class="toggle" type="button" aria-label="Dark mode" aria-pressed="false" hidden>
+                    <svg class="icon moon" aria-hidden="true" viewBox="0 0 24 24">
+                        <path d="M20.7 14a9.1 9.1 0 0 1-10.6-10.8A9.2 9.2 0 1 0 20.7 14Z"/>
+                    </svg>
+                    <svg class="icon sun" aria-hidden="true" viewBox="0 0 24 24">
+                        <circle cx="12" cy="12" r="4.3"/>
+                        <path d="M12 1v2.5M12 20.5V23M1 12h2.5M20.5 12H23M4.2 4.2 6 6m12 12 1.8 1.8M4.2 19.8 6 18M18 6l1.8-1.8"/>
+                    </svg>
+                </button>
+                <a class="button contact-link" href="#contact">Get in touch <svg class="icon" aria-hidden="true"><use href="#out"/></svg></a>
+                <button class="menu" type="button" aria-label="Navigation menu" aria-controls="sections" aria-expanded="false" hidden>
+                    <svg class="icon" aria-hidden="true" viewBox="0 0 24 24"><path d="M3 8h18"/><path d="M3 16h18"/></svg>
+                </button>
+            </div>
+            <nav id="sections" aria-label="Sections">
+                <a href="#about">About</a>
+                <a href="#approach">Approach</a>
+                <a href="#speaking">Speaking &amp; workshops</a>
+                <a href="#open-to">Advisory</a>
+                <a href="#personality">Personality</a>
+                <a href="#trust">Community</a>
+            </nav>
         </div>
-    </nav>
+    </header>
 
-    <!-- Hero Section -->
-    <section class="hero" id="hero">
-        <div class="hero-content">
-            <div class="hero-text">
-                <p class="hero-greeting animate-in">What happens when you put a biologist behind a keyboard?</p>
-                <h1 class="hero-name animate-in">Jacob Fredegaard Hansen</h1>
-                <div class="hero-title-wrapper animate-in">
-                    <span class="hero-title-static">I </span>
-                    <span class="typed-text" id="typed-text">t</span>
-                    <span class="typed-cursor">|</span>
-                </div>
-                <p class="hero-positioning animate-in">
-                    Sitting at the intersection of computational biology, AI, and pharmaceutical education —
-                    and building the bridges between them.
+    <main class="wrap" id="main">
+        <section class="hero" aria-labelledby="name">
+            <div class="hero-copy">
+                <p class="location">
+                    <svg class="icon" viewBox="0 0 24 24" aria-hidden="true">
+                        <path d="M20 10c0 5.5-8 12-8 12S4 15.5 4 10a8 8 0 1 1 16 0Z"/>
+                        <circle cx="12" cy="10" r="2.7"/>
+                    </svg>
+                    Copenhagen, Denmark
                 </p>
-                <p class="hero-description animate-in">
-                    Curiosity-driven data scientist who believes the best innovations happen when you empower people to think differently about their data.
+                <h1 id="name">Jacob<br>Fredegaard<br>Hansen<span class="dot"></span></h1>
+                <p class="lede">I give talks, run workshops and moderate panels on AI in the life sciences.
+                    I help people build <span class="highlight">AI literacy<svg viewBox="0 0 200 12" preserveAspectRatio="none" aria-hidden="true">
+                        <path pathLength="1" d="M3 9Q83 -1 197 5Q160 4 120 9"/>
+                    </svg></span> and practical skills in pharmaceutical data science.</p>
+                <div class="links">
+                    <a class="button primary" href="mailto:jacobfh95@gmail.com?subject=AI%20talk%2C%20workshop%20or%20panel%20moderation" aria-label="Invite me by email for a talk, workshop or panel discussion">Invite me <svg class="icon" aria-hidden="true"><use href="#mail"/></svg></a>
+                    <a class="social" href="https://linkedin.com/in/jacobfh" aria-label="LinkedIn" title="LinkedIn" target="_blank" rel="noopener">
+                        <svg class="icon" aria-hidden="true"><use href="#linkedin"/></svg>
+                    </a>
+                    <a class="social" href="https://github.com/jacobfh1" aria-label="GitHub" title="GitHub" target="_blank" rel="noopener">
+                        <svg class="icon" aria-hidden="true"><use href="#github"/></svg>
+                    </a>
+                    <a class="social" href="https://jacobfh.com" aria-label="Photography portfolio" title="Photography" target="_blank" rel="noopener">
+                        <svg class="icon" viewBox="0 0 24 24" aria-hidden="true">
+                            <path d="M4 6.5h3L9 4h6l2 2.5h3a2 2 0 0 1 2 2v10a2 2 0 0 1-2 2H4a2 2 0 0 1-2-2v-10a2 2 0 0 1 2-2Z"/>
+                            <circle cx="12" cy="13" r="4"/>
+                        </svg>
+                    </a>
+                </div>
+            </div>
+            <div class="portrait">
+                <svg class="photo" viewBox="-35 0 700 800" role="img" aria-label="Portrait of Jacob Fredegaard Hansen">
+                    <defs>
+                        <clipPath id="frame">
+                            <circle cx="315" cy="449" r="350"/>
+                            <rect x="110" width="435" height="360"/>
+                        </clipPath>
+                        <clipPath id="silhouette">
+                            <path d="M0 677 Q58 647 111 637 L165 625 Q186 616 210 614
+                                Q219 613 220 607 Q226 561 239 544
+                                Q238 538 228 524 Q199 482 185 422
+                                C170 424 163 406 157 386 Q139 353 134 319
+                                C122 291 130 282 150 291 L148 265 L149 233
+                                Q150 178 165 143 L163 142 L171 128
+                                Q181 105 205 84 L199 85 L218 72 L208 75 L232 63 L228 61
+                                L257 53 L252 49 L270 49 L291 41 L285 39 L311 40
+                                L321 37 L335 40 L354 37 L349 40 L380 44
+                                L401 56 L397 51 L423 67 L418 61 L437 74 L451 85
+                                Q490 123 504 167 L511 206 L510 211 Q522 259 516 288
+                                C538 281 551 298 527 343 Q525 369 512 390
+                                Q502 420 482 423 Q475 473 453 500 L451 539
+                                Q483 544 491 570 Q504 594 510 628 Q528 647 600 687
+                                V899 H0Z"/>
+                        </clipPath>
+                    </defs>
+                    <circle cx="315" cy="449" r="350" fill="var(--accent)"/>
+                    <g clip-path="url(#frame)">
+                        <image href="assets/profile-bw.jpg" width="600" height="899" clip-path="url(#silhouette)"/>
+                    </g>
+                </svg>
+                <svg class="rays" viewBox="0 0 96 92" fill="currentColor" aria-hidden="true">
+                    <path d="M8 45Q6 45 6 40L14 5Q17 -1 21 3Q24 5 22 11L11 43Q10 46 8 45ZM32 57Q29 55 31 51Q46 29 66 13Q72 10 74 16Q74 19 69 23Q49 40 36 56Q34 59 32 57ZM50 81Q49 78 53 76L86 64Q94 63 94 69Q94 73 88 74L55 83Q51 84 50 81Z"/>
+                </svg>
+                <svg class="swoop" viewBox="0 0 180 106" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="4" stroke-linecap="round" stroke-linejoin="round">
+                    <path pathLength="1" d="M4 90C72 116 118 30 80 37C44 44 87 124 169 10"/>
+                    <path class="head" pathLength="1" d="M131 17Q154 14 171 6L166 44"/>
+                </svg>
+            </div>
+        </section>
+
+        <section class="block" id="about">
+            <div class="story">
+                <h2 class="illustrated">
+                    <svg class="sketch about" viewBox="0 0 56 52" aria-hidden="true">
+                        <path class="ink" pathLength="1" d="M12 17 26 10 39 18 38 34 24 41 11 33 12 17Zm4 3 10-5m8 6-.6 10m-9 5-9-5M39 18l7-5M11 33l-4 5M24 41l1 5"/>
+                        <circle class="spot" cx="48" cy="11" r="4.3"/><circle class="spot" cx="6" cy="40" r="3.6"/>
+                    </svg>
+                    About me
+                </h2>
+                <p>
+                    I started out in a wet lab, but I was always more interested in the data
+                    than in the pipetting.
                 </p>
-                <div class="hero-cta animate-in">
-                    <a href="#about" class="btn btn-primary">Read My Story</a>
-                    <a href="#contact" class="btn btn-outline">
-                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" style="width:16px;height:16px"><line x1="22" y1="2" x2="11" y2="13"></line><polygon points="22 2 15 22 11 13 2 9 22 2"></polygon></svg>
-                        Let's Collaborate
-                    </a>
-                </div>
-                <div class="hero-social animate-in">
-                    <a href="https://github.com/jacobfh1" target="_blank" rel="noopener" aria-label="GitHub">
-                        <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 0C5.37 0 0 5.37 0 12c0 5.31 3.435 9.795 8.205 11.385.6.105.825-.255.825-.57 0-.285-.015-1.23-.015-2.235-3.015.555-3.795-.735-4.035-1.41-.135-.345-.72-1.41-1.23-1.695-.42-.225-1.02-.78-.015-.795.945-.015 1.62.87 1.845 1.23 1.08 1.815 2.805 1.305 3.495.99.105-.78.42-1.305.765-1.605-2.67-.3-5.46-1.335-5.46-5.925 0-1.305.465-2.385 1.23-3.225-.12-.3-.54-1.53.12-3.18 0 0 1.005-.315 3.3 1.23.96-.27 1.98-.405 3-.405s2.04.135 3 .405c2.295-1.56 3.3-1.23 3.3-1.23.66 1.65.24 2.88.12 3.18.765.84 1.23 1.905 1.23 3.225 0 4.605-2.805 5.625-5.475 5.925.435.375.81 1.095.81 2.22 0 1.605-.015 2.895-.015 3.3 0 .315.225.69.825.57A12.02 12.02 0 0024 12c0-6.63-5.37-12-12-12z"></path></svg>
-                    </a>
-                    <a href="https://linkedin.com/in/jacobfh" target="_blank" rel="noopener" aria-label="LinkedIn">
-                        <svg viewBox="0 0 24 24" fill="currentColor"><path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433a2.062 2.062 0 01-2.063-2.065 2.064 2.064 0 112.063 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z"></path></svg>
-                    </a>
-                    <a href="https://instagram.com/jacobfh" target="_blank" rel="noopener" aria-label="Instagram">
-                        <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zM12 0C8.741 0 8.333.014 7.053.072 2.695.272.273 2.69.073 7.052.014 8.333 0 8.741 0 12c0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98C8.333 23.986 8.741 24 12 24c3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98C15.668.014 15.259 0 12 0zm0 5.838a6.162 6.162 0 100 12.324 6.162 6.162 0 000-12.324zM12 16a4 4 0 110-8 4 4 0 010 8zm6.406-11.845a1.44 1.44 0 100 2.881 1.44 1.44 0 000-2.881z"></path></svg>
-                    </a>
-                    <a href="https://x.com/jacobfh" target="_blank" rel="noopener" aria-label="X / Twitter">
-                        <svg viewBox="0 0 24 24" fill="currentColor"><path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z"></path></svg>
-                    </a>
-                    <a href="https://jacobfh.com" target="_blank" rel="noopener" aria-label="Photography portfolio">
-                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M23 19a2 2 0 01-2 2H3a2 2 0 01-2-2V8a2 2 0 012-2h4l2-3h6l2 3h4a2 2 0 012 2z"></path><circle cx="12" cy="13" r="4"></circle></svg>
-                    </a>
+                <p>
+                    I went on to analyse proteomics data and explore protein structures.
+                    At the University of Southern Denmark (SDU), I taught biostatistics in R
+                    and applied bioinformatics. That’s where I discovered how much I enjoy
+                    helping people make sense of their results.
+                </p>
+                <p>
+                    My favourite moment is when <em>Can I do this?</em> turns into
+                    <em>Could I try this on my own data tomorrow?</em>
+                </p>
+            </div>
+            <ol class="journey" aria-label="My path from the lab to teaching">
+                <li>
+                    <svg class="sketch" viewBox="0 0 60 56" aria-hidden="true">
+                        <path class="tint" stroke="none" d="M17 33q7-4 14 0t12 0l6 12q2 5-5 5H15q-6 0-4-5Z"/>
+                        <path d="M21 6q9-1 18 0M24 7v14L10 44q-3 7 6 7l28-1q9 0 5-8L36 20V7M17 33q6-4 13 0t12 0"/>
+                        <circle cx="23" cy="41" r="1.7" fill="currentColor" stroke="none"/>
+                        <circle cx="31" cy="44" r="2" fill="currentColor" stroke="none"/>
+                        <circle class="tint" cx="45" cy="17" r="3.4"/>
+                        <path class="signal" d="m51 8 1-1"/>
+                    </svg>
+                    Biochemistry
+                    <svg class="trail" viewBox="0 0 160 40" preserveAspectRatio="none" aria-hidden="true">
+                        <path pathLength="1" d="M4 23Q68-4 154 20m-14-12 15 12-18 6"/>
+                    </svg>
+                </li>
+                <li>
+                    <svg class="sketch" viewBox="0 0 60 56" aria-hidden="true">
+                        <path d="M9 39 10 12q0-4 4-4l32-1q5 0 5 5v27M9 39l42-.5 6 7q1 3-4 3l-46 1q-5 0-4-3l6-8Z"/>
+                        <path class="signal" d="M18 16c11 0 11 15 24 15M18 31c11 0 11-15 24-15"/>
+                        <path stroke-width="2.1" d="M21 17v13m5-10v7m8-7v7m5-10v13M26 43h8"/>
+                    </svg>
+                    Computational biomedicine
+                    <svg class="trail" viewBox="0 0 160 40" preserveAspectRatio="none" aria-hidden="true">
+                        <path pathLength="1" d="M4 16q68 25 150-3m-18-4 19 4-13 13"/>
+                    </svg>
+                </li>
+                <li>
+                    <svg class="sketch" viewBox="0 0 60 56" aria-hidden="true">
+                        <path d="M9 7Q7 24 9 48l44-1M15 39q19-10 35-27"/>
+                        <circle class="tint" cx="18" cy="27" r="3.5"/>
+                        <circle class="tint" cx="30" cy="19" r="3.5"/>
+                        <circle class="tint" cx="34" cy="36" r="3.5"/>
+                        <circle class="tint" cx="47" cy="27" r="3.5"/>
+                    </svg>
+                    Data science
+                    <svg class="trail" viewBox="0 0 160 40" preserveAspectRatio="none" aria-hidden="true">
+                        <path pathLength="1" d="M4 23C48 34 52 3 98 12q27 6 56 6M140 8l15 10-16 9"/>
+                    </svg>
+                </li>
+                <li>
+                    <svg class="sketch" viewBox="0 0 60 56" aria-hidden="true">
+                        <path class="tint" d="M17 9q0-5 6-5l16 1q5 0 5 5v8q0 5-6 5h-9l-7 5 1-5q-7 0-6-5Z"/>
+                        <path d="m26 17 3-8 4 8m-6-3h5m5-5v8M6 32c0-8 13-9 13 0s-13 9-13 0ZM3 51q1-10 10-10 10 0 11 10m16-19c0-8 13-9 13 0s-13 9-13 0ZM36 51q1-10 11-10 9 0 10 10"/>
+                    </svg>
+                    AI &amp; people development
+                </li>
+            </ol>
+            <div class="current-role">
+                <h2>My work today</h2>
+                <h3>Lead of People Development &amp; Data Science Specialist</h3>
+                <p class="where"><a href="https://cpdse.dk/people-development/">Center for Pharmaceutical Data Science Education</a> (CPDSE), <span>University of Copenhagen</span></p>
+                <p>
+                    I design and run training in AI and pharmaceutical data science for lab technicians,
+                    PhD fellows and senior researchers. It ranges from one-off workshops to longer programmes.
+                </p>
+                <p>
+                    I also lead projects that help colleagues use AI safely and effectively.
+                    I started AI Playground so we could try out tools together and compare notes.
+                </p>
+                <div class="aside">
+                    <a class="more" href="https://linkedin.com/in/jacobfh" target="_blank" rel="noopener">My background on LinkedIn <svg class="icon" aria-hidden="true"><use href="#out"/></svg></a>
+                    <a class="more" href="mailto:jacobfh95@gmail.com?subject=CV%20request">Ask for my CV <svg class="icon" aria-hidden="true"><use href="#mail"/></svg></a>
                 </div>
             </div>
-            <div class="hero-image animate-in">
-                <div class="hero-image-wrapper">
-                    <img src="assets/profile-bw.jpg" alt="Black and white portrait of Jacob Fredegaard Hansen, Bioinformatician and Data Science Specialist in Copenhagen" class="profile-img profile-bw" loading="lazy">
-                    <img src="assets/profile-color.jpg" alt="Jacob Fredegaard Hansen - Bioinformatician specialising in computational protein design and drug discovery" class="profile-img profile-color" loading="lazy">
-                </div>
+        </section>
+
+        <section class="block" id="approach" aria-labelledby="approach-title">
+            <div class="method">
+                <h2 id="approach-title">My approach</h2>
+                <ol class="steps">
+                    <li>
+                        <h3>Understand</h3>
+                        <p>I ask what takes up your time, where you get stuck and what you’ve already tried.</p>
+                    </li>
+                    <li>
+                        <h3>Explore</h3>
+                        <p>We pick a task you know well and try it with and without AI. What gets easier? What gets harder?</p>
+                    </li>
+                    <li>
+                        <h3>Apply</h3>
+                        <p>We decide what’s worth using at your desk or in the lab and how you’ll check the results.</p>
+                    </li>
+                </ol>
             </div>
-        </div>
-        <div class="scroll-indicator">
-            <div class="scroll-arrow"></div>
-        </div>
-    </section>
-
-    <!-- About Section -->
-    <section class="section about" id="about">
-        <div class="container">
-            <h2 class="section-title reveal">The Short Version</h2>
-            <div class="about-grid">
-                <div class="about-text reveal">
-                    <h3 class="about-subtitle">From molecules to models</h3>
-                    <p>
-                        I started in a wet lab, pipetting and staring at protein gels. Somewhere along the way, I realised
-                        the most exciting part wasn't the experiment itself - it was the data it produced. That
-                        curiosity pulled me from biochemistry into computational biomedicine, and eventually into the
-                        role I have today: helping researchers and students unlock the power of data science and AI.
-                    </p>
-
-                    <h3 class="about-subtitle">What drives me</h3>
-                    <p>
-                        I'm driven by watching people grow. Whether it's a scout learning to lead a patrol, a clinician
-                        running their first R script, a professor discovering what AI can do for their teaching, or a
-                        student winning a Gold Medal at an international competition - that moment of
-                        transformation is what gets me out of bed.
-                    </p>
-                    <p>
-                        To make those moments happen, I combine state-of-the-art data science and AI with bioinformatics
-                        tools. Together, these can spark novel innovations that wouldn't exist in either field alone.
-                    </p>
-
-                    <blockquote class="about-manifesto">
-                        The next breakthrough in drug discovery won't come from biology alone, or from AI alone.
-                        It will come from people who speak both languages fluently - and I think teaching that
-                        fluency is one of the most important things I can do.
-                    </blockquote>
-
-                    <div class="download-badges">
-                        <a href="#contact" class="download-badge">
-                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="22" y1="2" x2="11" y2="13"></line><polygon points="22 2 15 22 11 13 2 9 22 2"></polygon></svg>
-                            Request my CV
-                        </a>
-                        <a href="#experience" class="download-badge">
-                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="7" width="20" height="14" rx="2" ry="2"></rect><path d="M16 21V5a2 2 0 00-2-2h-4a2 2 0 00-2 2v16"></path></svg>
-                            See Where I've Been
-                        </a>
-                    </div>
+            <figure class="focus-areas">
+                <div class="venn" role="group" aria-label="How people, technology and the life sciences come together to make AI useful in practice">
+                    <button class="discipline people" type="button" aria-controls="people-detail" disabled>
+                        <span>People</span>
+                    </button>
+                    <button class="discipline technology" type="button" aria-controls="technology-detail" disabled>
+                        <span>Technology</span>
+                    </button>
+                    <button class="discipline science" type="button" aria-controls="science-detail" disabled>
+                        <span>Life sciences</span>
+                    </button>
+                    <svg class="overlap" viewBox="0 0 520 490" aria-hidden="true">
+                        <path d="M260 178.2A165 165 0 0 1 338.94 314.9A165 165 0 0 1 181.06 314.9A165 165 0 0 1 260 178.2Z"/>
+                        <text x="260" y="244">Making AI<tspan x="260" dy="25">useful in</tspan><tspan x="260" dy="25">practice</tspan></text>
+                    </svg>
+                    <span class="venn-hint" aria-hidden="true" hidden>
+                        Pick a circle
+                        <svg viewBox="0 0 78 46" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round">
+                            <path d="M73 4C72 30 58 42 45 37S42 16 50 21C62 30 33 51 5 26M7 39 4 25l14 1"/>
+                        </svg>
+                    </span>
                 </div>
-                <div class="about-details reveal">
-                    <div class="detail-card">
-                        <div class="detail-icon">
-                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0118 0z"></path><circle cx="12" cy="10" r="3"></circle></svg>
-                        </div>
-                        <div>
-                            <h4>Location</h4>
-                            <p>Copenhagen, Denmark</p>
-                        </div>
-                    </div>
-                    <div class="detail-card">
-                        <div class="detail-icon">
-                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="7" width="20" height="14" rx="2" ry="2"></rect><path d="M16 21V5a2 2 0 00-2-2h-4a2 2 0 00-2 2v16"></path></svg>
-                        </div>
-                        <div>
-                            <h4>Current Role</h4>
-                            <p>Data Science Specialist, <a href="https://www.cpdse.dk" target="_blank" rel="noopener" style="color: var(--accent); text-decoration: none;">CPDSE</a> - University of Copenhagen</p>
-                        </div>
-                    </div>
-                    <div class="detail-card">
-                        <div class="detail-icon">
-                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 10v6M2 10l10-5 10 5-10 5z"></path><path d="M6 12v5c6 5 6 5 12 0v-5"></path></svg>
-                        </div>
-                        <div>
-                            <h4>Background</h4>
-                            <p>MSc Computational Biomedicine, SDU</p>
-                        </div>
-                    </div>
-                    <div class="detail-card">
-                        <div class="detail-icon">
-                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"></circle><line x1="2" y1="12" x2="22" y2="12"></line><path d="M12 2a15.3 15.3 0 014 10 15.3 15.3 0 01-4 10 15.3 15.3 0 01-4-10 15.3 15.3 0 014-10z"></path></svg>
-                        </div>
-                        <div>
-                            <h4>Languages</h4>
-                            <p>Danish (Native), English (Fluent), German (Intermediate)</p>
-                        </div>
-                    </div>
-                </div>
+                <figcaption class="perspectives" aria-live="polite" aria-atomic="true">
+                    <p id="people-detail"><strong>People.</strong> A lab technician and a senior researcher might ask the same question for different reasons. I like finding out why.</p>
+                    <p id="technology-detail"><strong>Technology.</strong> I’m interested in how generative AI can help with scientific research and everyday tasks. Where can it save time, and what still needs a human eye?</p>
+                    <p id="science-detail"><strong>Life sciences.</strong> My training in biochemistry taught me to ask how the data were collected before deciding what they can tell us.</p>
+                </figcaption>
+            </figure>
+        </section>
+
+        <section class="block" id="speaking">
+            <div>
+                <h2 class="illustrated">
+                    <svg class="sketch mic" viewBox="0 0 56 52" aria-hidden="true">
+                        <g transform="rotate(18 24 26)">
+                          <path class="tint" d="M16 20V12a8 8 0 0 1 16 0v9a8 8 0 0 1-16-1Z"/>
+                          <path class="ink" pathLength="1" d="M16 20Q15 6 22 5c7-2 10 3 10 9v8c0 11-16 12-16-2Zm.3-7h4m-4 5h4M10 19c-1 22 29 23 28 0M24 36l-.5 10m-8 1 16-.5"/>
+                        </g>
+                        <path class="signal" d="M43 13l4-6m-2 12 7-2m-8 8 6 3"/>
+                    </svg>
+                    Speaking &amp; moderation
+                </h2>
+                <figure class="event-photo" id="sund-innovation-day">
+                    <img src="assets/sund-innovation-day-2026.webp" width="1440" height="960" loading="lazy"
+                         alt="Jacob Fredegaard Hansen smiles as he sits on stage with his notes in hand.">
+                    <figcaption>I moderated the talk “Redefining Translation in the Age of AI” at the University of Copenhagen’s SUND Innovation Day 2026.</figcaption>
+                </figure>
             </div>
-        </div>
-    </section>
-
-    <!-- Experience Section -->
-    <section class="section experience" id="experience">
-        <div class="container">
-            <h2 class="section-title reveal">Where I've Been</h2>
-            <p class="section-subtitle reveal">Click or drag a role to explore the details.</p>
-            <div class="itl-timeline reveal">
-                <div class="itl-track">
-                    <div class="itl-progress" id="itl-progress"></div>
-                </div>
-                <div class="itl-nodes" id="itl-nodes">
-                    <button class="itl-node active" data-index="0" aria-label="Data Science Specialist, 2025–Present">
-                        <span class="itl-dot"></span>
-                        <span class="itl-year">2025</span>
-                    </button>
-                    <button class="itl-node" data-index="1" aria-label="DDSA Panel Member, 2024–Present">
-                        <span class="itl-dot"></span>
-                        <span class="itl-year">2024</span>
-                    </button>
-                    <button class="itl-node" data-index="2" aria-label="iGEM Supervisor, 2023–2024">
-                        <span class="itl-dot"></span>
-                        <span class="itl-year">2023</span>
-                    </button>
-                    <button class="itl-node" data-index="3" aria-label="Data Scientist, 2022–2024">
-                        <span class="itl-dot"></span>
-                        <span class="itl-year">2022</span>
-                    </button>
-                    <button class="itl-node" data-index="4" aria-label="Life Science Fyn, 2022–2024">
-                        <span class="itl-dot"></span>
-                        <span class="itl-year">LSF</span>
-                    </button>
-                    <button class="itl-node" data-index="5" aria-label="Outreach Ambassador, 2019–2022">
-                        <span class="itl-dot"></span>
-                        <span class="itl-year">2019</span>
-                    </button>
-                    <button class="itl-node" data-index="6" aria-label="Freelance Photographer">
-                        <span class="itl-dot"></span>
-                        <span class="itl-year"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" style="width:14px;height:14px"><path d="M23 19a2 2 0 01-2 2H3a2 2 0 01-2-2V8a2 2 0 012-2h4l2-3h6l2 3h4a2 2 0 012 2z"></path><circle cx="12" cy="13" r="4"></circle></svg></span>
-                    </button>
-                </div>
-                <div class="itl-cards" id="itl-cards">
-                <div class="itl-cards-track" id="itl-cards-track">
-                    <div class="itl-card active" data-index="0">
-                        <div class="itl-card-header">
-                            <div>
-                                <h3>Data Science Specialist</h3>
-                                <a href="https://www.cpdse.dk" target="_blank" rel="noopener" class="itl-card-org">Center for Pharmaceutical Data Science Education</a>
-                                <p class="itl-card-sub">Dept. of Drug Design &amp; Pharmacology, University of Copenhagen</p>
-                            </div>
-                            <span class="timeline-badge current">2025 – Present</span>
-                        </div>
-                        <div class="itl-card-body">
-                            <p>Leading cross-institutional AI workflow development and designing data science curricula across pharmaceutical programmes at UCPH and SDU. Building hands-on teaching frameworks, workshops, and strategic outreach connecting academia with industry.</p>
-                            <div class="itl-card-tags">
-                                <span>AI Workflows</span><span>Curriculum Design</span><span>Cross-Institutional</span><span>Industry Outreach</span>
-                            </div>
-                        </div>
-                    </div>
-                    <div class="itl-card" data-index="1">
-                        <div class="itl-card-header">
-                            <div>
-                                <h3>Young Academy Panel Member</h3>
-                                <a href="https://ddsa.dk" target="_blank" rel="noopener" class="itl-card-org">DDSA - Danish Data Science Academy</a>
-                            </div>
-                            <span class="timeline-badge">2024 – Present</span>
-                        </div>
-                        <div class="itl-card-body">
-                            <p>Shaping DDSA strategy and serving as jury member in the Danish National Championship in AI (DMiAI). Helping strengthen the Danish data science ecosystem through community initiatives.</p>
-                            <div class="itl-card-tags">
-                                <span>Strategy</span><span>DMiAI Jury</span><span>Community</span>
-                            </div>
-                        </div>
-                    </div>
-                    <div class="itl-card" data-index="2">
-                        <div class="itl-card-header">
-                            <div>
-                                <h3>iGEM Supervisor</h3>
-                                <p class="itl-card-org">SDU-Denmark iGEM Team</p>
-                                <p class="itl-card-sub">Novo Nordisk Foundation supported</p>
-                            </div>
-                            <span class="timeline-badge">2023 – 2024</span>
-                        </div>
-                        <div class="itl-card-body">
-                            <p>Mentored student teams in the world's largest synthetic biology competition. 2023: Gold Medal + Special Prize for Best Integrated Human Practices, nominated for Best Bioremediation, Best Sustainable Development Impact, and Best Presentation. 2024: Silver Medal + nominated for Best Education.</p>
-                            <div class="itl-card-tags">
-                                <span>Gold Medal 2023</span><span>Silver Medal 2024</span><span>Best Human Practices</span><span>Synthetic Biology</span><span>Mentorship</span>
-                            </div>
-                        </div>
-                    </div>
-                    <div class="itl-card" data-index="3">
-                        <div class="itl-card-header">
-                            <div>
-                                <h3>Data Scientist in Computational Proteomics</h3>
-                                <a href="https://www.sdu.dk/en/forskning/protein" target="_blank" rel="noopener" class="itl-card-org">Protein Research Group, University of Southern Denmark</a>
-                            </div>
-                            <span class="timeline-badge">2022 – 2024</span>
-                        </div>
-                        <div class="itl-card-body">
-                            <p>Built and integrated a proteomic workflow into the <a href="https://hds-sandbox.github.io" target="_blank" rel="noopener">National Health Data Science Sandbox</a>. Created Docker-based environments on UCloud HPC with GPU-accelerated protein structure prediction. Co-founded the AI Special Interest Group and supported 60+ researchers.</p>
-                            <div class="itl-card-tags">
-                                <span>Proteomics</span><span>Docker</span><span>HPC</span><span>AlphaFold</span><span>60+ Researchers</span>
-                            </div>
-                        </div>
-                    </div>
-                    <div class="itl-card" data-index="4">
-                        <div class="itl-card-header">
-                            <div>
-                                <h3>Content Creation &amp; Multimedia Specialist</h3>
-                                <p class="itl-card-org">Life Science Fyn</p>
-                            </div>
-                            <span class="timeline-badge">2022 – 2024</span>
-                        </div>
-                        <div class="itl-card-body">
-                            <p>Elevated the profile of the life science sector on Funen through high-quality photo and video content for marketing campaigns, PR initiatives, and social media. Leveraged a biochemistry background to authenticate science communication and outreach.</p>
-                            <div class="itl-card-tags">
-                                <span>Science Communication</span><span>Photography</span><span>Video</span><span>Life Science</span>
-                            </div>
-                        </div>
-                    </div>
-                    <div class="itl-card" data-index="5">
-                        <div class="itl-card-header">
-                            <div>
-                                <h3>Outreach Ambassador &amp; Teaching Assistant</h3>
-                                <p class="itl-card-org">University of Southern Denmark</p>
-                            </div>
-                            <span class="timeline-badge">2019 – 2022</span>
-                        </div>
-                        <div class="itl-card-body">
-                            <p>Introduced high school students to bioinformatics through lectures and hands-on exercises. Served on the departmental Teaching Committee and supported IT infrastructure.</p>
-                            <div class="itl-card-tags">
-                                <span>Bioinformatics</span><span>Outreach</span><span>Teaching Committee</span>
-                            </div>
-                        </div>
-                    </div>
-                    <div class="itl-card" data-index="6">
-                        <div class="itl-card-header">
-                            <div>
-                                <h3>Freelance Photographer</h3>
-                                <a href="https://jacobfh.com" target="_blank" rel="noopener" class="itl-card-org">jacobfh.com</a>
-                            </div>
-                            <span class="timeline-badge">2013 – Ongoing</span>
-                        </div>
-                        <div class="itl-card-body">
-                            <p>Self-taught photographer specialising in concert, event, and life science photography. Published by UNICEF, Danmarks Radio, TV2 Danmark, Aller Media, and Berlingske Media. Collaborations with Odense Municipality, Roskilde Festival, and the University of Southern Denmark.</p>
-                            <div class="itl-card-tags">
-                                <span>Concerts</span><span>Roskilde Festival</span><span>Life Science</span><span>UNICEF</span><span>DR / TV2</span>
-                            </div>
-                        </div>
-                    </div>
-                </div>
-                </div>
+            <div id="teaching">
+                <h3 id="ai-workshops" class="illustrated">
+                    <svg class="sketch points" viewBox="0 0 56 52" aria-hidden="true">
+                        <path class="ink" pathLength="1" d="m7 37 13-16 13 9L49 10"/>
+                        <circle class="spot" cx="7" cy="37" r="4.6"/><circle cx="20" cy="21" r="4.6" class="plain"/><circle cx="33" cy="30" r="4.6" class="plain"/><circle class="spot" cx="49" cy="10" r="4.6"/>
+                    </svg>
+                    Talks &amp; hands-on workshops
+                </h3>
+                <p>
+                    I use examples from your work and adapt my language to suit technical and
+                    non-technical audiences of all sizes.
+                </p>
+                <ul class="questions">
+                    <li><strong>Generative AI in research.</strong> What might get lost when AI summarises a research paper in one paragraph?</li>
+                    <li><strong>Responsible AI use.</strong> What can you safely share with an AI tool, and how can you tell when it’s wrong?</li>
+                    <li><strong>AI adoption.</strong> Does AI still save your team time once you’ve checked the results?</li>
+                </ul>
+                <h3>Need a moderator?</h3>
+                <p>
+                    I draw on my background in biochemistry, molecular biology and computational
+                    biomedicine to ask how AI could change the way people work in pharma.
+                </p>
+                <p>
+                    I like to get the panellists talking to each other and bring the audience’s
+                    questions into the conversation.
+                </p>
+                <a class="button primary" href="mailto:jacobfh95@gmail.com?subject=AI%20talk%2C%20workshop%20or%20panel%20moderation" aria-label="Invite me by email for a talk, workshop or panel discussion">Invite me <svg class="icon" aria-hidden="true"><use href="#mail"/></svg></a>
             </div>
-        </div>
-    </section>
+        </section>
 
-    <!-- Education Section -->
-    <section class="section education-section" id="education">
-        <div class="container">
-            <h2 class="section-title reveal">Education</h2>
-            <div class="education-grid reveal-stagger">
-                <div class="education-card reveal">
-                    <div class="education-year">2020 – 2022</div>
-                    <h3>Master of Science</h3>
-                    <p class="education-field">Computational Biomedicine</p>
-                    <p class="education-school">University of Southern Denmark, Odense</p>
-                    <div class="education-details">
-                        <p>
-                            Master project (60 ECTS): <em>PWM-based Prediction of Transcription Factor Binding Sites</em>.
-                            Worked across Functional Genomics and Data Science &amp; Statistics, developing expertise
-                            in R, Linux, Bash, and DuckDB for large-scale data analysis.
-                        </p>
-                    </div>
-                </div>
-
-                <div class="education-card reveal">
-                    <div class="education-year">2017 – 2020</div>
-                    <h3>Bachelor of Science</h3>
-                    <p class="education-field">Biochemistry &amp; Molecular Biology</p>
-                    <p class="education-school">University of Southern Denmark, Odense</p>
-                    <div class="education-details">
-                        <p>
-                            Thesis on genome-wide PPARγ analysis with Prof. Susanne Mandrup.
-                            Won a Gold Medal for <em>Conjugaid</em> in the iGEM Competition through the
-                            SDU Talent Program (additional 30 ECTS). Chaired the department's student association.
-                        </p>
-                    </div>
-                </div>
+        <section class="block open-to" id="open-to" aria-labelledby="advisory-title">
+            <h2 id="advisory-title" class="illustrated">
+                <svg class="sketch compass" viewBox="0 0 56 52" aria-hidden="true">
+                    <path class="ink" pathLength="1" d="M27 5C16 4 5 15 6 27c1 13 11 21 23 20 13-1 21-10 20-23C48 12 38 4 27 5Zm0 1v4m0 32v4M7 26h4m33 0h4"/>
+                    <g class="needle"><path class="tint" d="m40 14-8 16-9-8Z"/><path d="m40 14-8 16-17 8 8-16 17-8Zm-17 8 9 8"/></g>
+                </svg>
+                Advisory &amp; board roles
+            </h2>
+            <div>
+                <p>
+                    If you’re looking for a board member, adviser or consultant, I can help you
+                    decide where AI and data science fit into your strategy and which skills
+                    your team needs.
+                </p>
+                <p>
+                    As a member of the <a href="https://ddsa.dk/yap/">Young Academy Panel</a>, I’ve given
+                    feedback on the Danish Data Science Academy’s strategy. I also contribute to IDA’s
+                    Sustainable Leadership group and have chaired the board of the student
+                    association at SDU’s Department of Biochemistry and Molecular Biology in Odense.
+                </p>
+                <ul class="chips fields" aria-label="Fields">
+                    <li>Life sciences</li>
+                    <li>Pharma</li>
+                    <li>Education</li>
+                    <li>AI</li>
+                    <li>Data science</li>
+                    <li>Skills development</li>
+                </ul>
+                <a class="more" href="mailto:jacobfh95@gmail.com?subject=Board%2C%20advisory%20or%20consultancy%20role">Get in touch about a role <svg class="icon" aria-hidden="true"><use href="#mail"/></svg></a>
             </div>
-        </div>
-    </section>
+        </section>
 
-    <!-- Teaching Section -->
-    <section class="section teaching" id="teaching">
-        <div class="container">
-            <h2 class="section-title reveal">Teaching &amp; Mentorship</h2>
-            <p class="section-subtitle reveal">
-                I teach to make the complex accessible. My courses blend bioinformatics, data science, and
-                real-world biomedical data - so students don't just learn theory, they build something they can use.
+        <section class="block" id="personality">
+            <h2>Personality</h2>
+            <p>
+                I’m a curious optimist who loves bringing people from different backgrounds together.
+                I’m at my best in a team where we can speak openly, aim high, try new ideas
+                and have a laugh along the way.
             </p>
-            <div class="teaching-grid reveal-stagger">
-                <div class="teaching-card reveal">
-                    <div class="teaching-level">MSc</div>
-                    <h3>Biostatistics in R I &amp; II</h3>
-                    <p class="teaching-role">Lead instructor &amp; course designer</p>
+            <div class="profiles">
+                <article class="card">
+                    <p class="card-kicker"><a href="https://www.16personalities.com/enfj-personality" target="_blank" rel="noopener">16Personalities</a></p>
+                    <h3>ENFJ-A <span>The Protagonist</span></h3>
                     <p>
-                        ANOVA, linear models, and hands-on R projects applied to omics data
-                        including RNA-seq, proteomics, and epidemiological datasets.
+                        Helping others grow gives me energy. When I mentored SDU’s teams
+                        in the iGEM synthetic biology competition, I loved seeing students
+                        find their own way to lead.
+                        <span class="profile-result">Diplomat role · People Mastery strategy</span>
                     </p>
-                </div>
+                    <dl class="traits">
+                        <div><dt>Extraverted</dt><dd><span style="--score:78%"></span><b>78%</b></dd></div>
+                        <div><dt>Intuitive</dt><dd><span style="--score:65%"></span><b>65%</b></dd></div>
+                        <div><dt>Feeling</dt><dd><span style="--score:56%"></span><b>56%</b></dd></div>
+                        <div><dt>Judging</dt><dd><span style="--score:57%"></span><b>57%</b></dd></div>
+                        <div><dt>Assertive</dt><dd><span style="--score:60%"></span><b>60%</b></dd></div>
+                    </dl>
+                </article>
 
-                <div class="teaching-card reveal">
-                    <div class="teaching-level">MSc</div>
-                    <h3>Protein Structure &amp; Modeling</h3>
-                    <p class="teaching-role">Co-instructor &amp; content developer</p>
+                <article class="card">
+                    <p class="card-kicker">DISC profile</p>
+                    <h3>Influence <span>Primary style</span></h3>
                     <p>
-                        Structural bioinformatics with AlphaFold2, AlphaFold3, ColabFold,
-                        ESMFold, and molecular visualization in VMD.
+                        When an idea excites me, I want to share it. That’s why I started
+                        CPDSE Connect, where colleagues explore pharmaceutical data science together.
                     </p>
-                </div>
-
-                <div class="teaching-card reveal">
-                    <div class="teaching-level">PhD</div>
-                    <h3>Applied Bioinformatics Workshops</h3>
-                    <p class="teaching-role">Module designer &amp; co-instructor</p>
-                    <p>
-                        Computational workflows on UCloud HPC with Git-based version control.
-                        Emphasis on reproducibility and practical scripting.
-                    </p>
-                </div>
-
-                <div class="teaching-card reveal">
-                    <div class="teaching-level">Mixed</div>
-                    <h3>Health Data Science Sandbox</h3>
-                    <p class="teaching-role">Lead on proteomics module</p>
-                    <p>
-                        Docker-based proteomics environment on UCloud HPC, enabling researchers
-                        with limited programming experience to analyse clinical datasets.
-                    </p>
-                </div>
-            </div>
-            <div class="teaching-cta reveal">
-                <a href="#contact" class="btn btn-primary">
-                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" style="width:16px;height:16px"><line x1="22" y1="2" x2="11" y2="13"></line><polygon points="22 2 15 22 11 13 2 9 22 2"></polygon></svg>
-                    Interested in a Workshop? Get in Touch
-                </a>
-                <a href="#contact" class="btn btn-outline" style="margin-left: 12px;">
-                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" style="width:16px;height:16px"><path d="M14 2H6a2 2 0 00-2 2v16a2 2 0 002 2h12a2 2 0 002-2V8z"></path><polyline points="14 2 14 8 20 8"></polyline></svg>
-                    Request Teaching Portfolio
-                </a>
-            </div>
-        </div>
-    </section>
-
-    <!-- Contributions Section -->
-    <section class="section contributions" id="contributions">
-        <div class="container">
-            <h2 class="section-title reveal">Contributions</h2>
-            <div class="contributions-list">
-                <div class="publication-item reveal">
-                    <div class="pub-type">Competition</div>
-                    <div class="pub-content">
-                        <h3>SDU-Denmark - iGEM 2024 (Silver Medal)</h3>
-                        <p class="pub-authors">SDU-Denmark iGEM Team - supervised by Jacob Fredegaard Hansen</p>
-                        <p class="pub-venue">iGEM Grand Jamboree 2024 - Nominated for Best Education</p>
-                        <p class="pub-desc">Supervised the SDU iGEM team to a Silver Medal with a nomination for Best Education.</p>
-                        <div class="pub-links">
-                            <a href="https://2024.igem.wiki/sdu-denmark/" target="_blank" rel="noopener">
-                                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" style="width:14px;height:14px"><path d="M18 13v6a2 2 0 01-2 2H5a2 2 0 01-2-2V8a2 2 0 012-2h6"></path><polyline points="15 3 21 3 21 9"></polyline><line x1="10" y1="14" x2="21" y2="3"></line></svg>
-                                Wiki
-                            </a>
-                        </div>
-                    </div>
-                </div>
-
-                <div class="publication-item reveal">
-                    <div class="pub-type">Competition</div>
-                    <div class="pub-content">
-                        <h3>vitroFAS - iGEM 2023 (Gold Medal)</h3>
-                        <p class="pub-authors">SDU-Denmark iGEM Team - supervised by Jacob Fredegaard Hansen</p>
-                        <p class="pub-venue">iGEM Grand Jamboree 2023 - Special Prize: Best Integrated Human Practices</p>
-                        <p class="pub-desc">Supervised the SDU iGEM team to a Gold Medal and multiple nominations including Best Bioremediation Project and Best Presentation.</p>
-                        <div class="pub-links">
-                            <a href="https://2023.igem.wiki/sdu-denmark/" target="_blank" rel="noopener">
-                                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" style="width:14px;height:14px"><path d="M18 13v6a2 2 0 01-2 2H5a2 2 0 01-2-2V8a2 2 0 012-2h6"></path><polyline points="15 3 21 3 21 9"></polyline><line x1="10" y1="14" x2="21" y2="3"></line></svg>
-                                Wiki
-                            </a>
-                        </div>
-                    </div>
-                </div>
-
-                <div class="publication-item reveal">
-                    <div class="pub-type">Competition</div>
-                    <div class="pub-content">
-                        <h3>Conjugaid - iGEM 2019 (Gold Medal)</h3>
-                        <p class="pub-authors">SDU-Denmark iGEM Team - including Jacob Fredegaard Hansen</p>
-                        <p class="pub-venue">iGEM 2019 - SDU Talent Program</p>
-                        <p class="pub-desc">Won a Gold Medal as part of the SDU-Denmark team through the extracurricular SDU Talent Program (30 ECTS).</p>
-                        <div class="pub-links">
-                            <a href="https://2019.igem.org/Team:SDU-Denmark" target="_blank" rel="noopener">
-                                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" style="width:14px;height:14px"><path d="M18 13v6a2 2 0 01-2 2H5a2 2 0 01-2-2V8a2 2 0 012-2h6"></path><polyline points="15 3 21 3 21 9"></polyline><line x1="10" y1="14" x2="21" y2="3"></line></svg>
-                                Wiki
-                            </a>
-                        </div>
-                    </div>
-                </div>
-
-                <div class="publication-item reveal">
-                    <div class="pub-type">Thesis</div>
-                    <div class="pub-content">
-                        <h3>PWM-based Prediction of Transcription Factor Binding Sites</h3>
-                        <p class="pub-authors">Jacob Fredegaard Hansen</p>
-                        <p class="pub-venue">MSc Thesis, University of Southern Denmark, 2022</p>
-                        <p class="pub-desc">60 ECTS master project supervised by Asst. Prof. Jesper Grud Skat Madsen, conducted across Functional Genomics and Data Science &amp; Statistics.</p>
-                    </div>
-                </div>
-            </div>
-        </div>
-    </section>
-
-    <!-- Beyond the Lab Section -->
-    <section class="section beyond" id="beyond">
-        <div class="container">
-            <h2 class="section-title reveal">Beyond the Lab</h2>
-            <p class="section-subtitle reveal">
-                The best ideas don't come from staring at a screen. They come from the space between disciplines,
-                between effort and rest, between a good book and a long run.
-            </p>
-
-            <!-- ENFJ-A Personality Block -->
-            <div class="personality-card reveal">
-                <div class="personality-header">
-                    <div class="personality-type-badge">
-                        <span class="personality-type-label">ENFJ-A</span>
-                        <span class="personality-type-name">The Protagonist</span>
-                    </div>
-                    <p class="personality-intro">
-                        I lead with conviction and curiosity - and it turns out that maps neatly onto a personality type.
-                        The ENFJ-A thrives on helping others grow, sees patterns where others see noise, and brings
-                        structure to ambitious ideas. That's me in a computational pipeline, a pharmaceutical data science classroom, a life science AI workshop - and equally, out on a long run or behind a camera lens.
-                        Each trait below connects directly to something I do - not as a coincidence, but as a blueprint.
-                    </p>
-                </div>
-                <div class="personality-traits" id="personality-traits">
-                    <div class="trait" data-pct="82" data-color="#3b82f6">
-                        <div class="trait-header">
-                            <span class="trait-name">Energy</span>
-                            <span class="trait-value">82% <strong>Extraverted</strong></span>
-                        </div>
-                        <div class="trait-bar-track">
-                            <div class="trait-bar-fill" style="--trait-color: #3b82f6;"></div>
-                        </div>
-                        <div class="trait-poles">
-                            <span class="trait-pole active">Extraverted</span>
-                            <span class="trait-pole">Introverted</span>
-                        </div>
-                        <p class="trait-context">Energised by people, not drained by them. Teaching 60+ researchers, running workshops, and co-founding an AI community aren't tasks I endure - they're where I do my best work.</p>
-                    </div>
-                    <div class="trait" data-pct="84" data-color="#f59e0b">
-                        <div class="trait-header">
-                            <span class="trait-name">Mind</span>
-                            <span class="trait-value">84% <strong>Intuitive</strong></span>
-                        </div>
-                        <div class="trait-bar-track">
-                            <div class="trait-bar-fill" style="--trait-color: #f59e0b;"></div>
-                        </div>
-                        <div class="trait-poles">
-                            <span class="trait-pole active">Intuitive</span>
-                            <span class="trait-pole">Observant</span>
-                        </div>
-                        <p class="trait-context">I see the bigger picture before the details - which is why I naturally bridge biology and AI, connect wet lab data to computational models, and translate scientific complexity into curricula that actually land.</p>
-                    </div>
-                    <div class="trait" data-pct="62" data-color="#10b981">
-                        <div class="trait-header">
-                            <span class="trait-name">Nature</span>
-                            <span class="trait-value">62% <strong>Feeling</strong></span>
-                        </div>
-                        <div class="trait-bar-track">
-                            <div class="trait-bar-fill" style="--trait-color: #10b981;"></div>
-                        </div>
-                        <div class="trait-poles">
-                            <span class="trait-pole">Thinking</span>
-                            <span class="trait-pole active">Feeling</span>
-                        </div>
-                        <p class="trait-context">Decisions are guided by impact on people, not just outcomes. That's why mentoring iGEM students, designing inclusive curricula, and investing in the next generation of scientists matters as much as publishing papers.</p>
-                    </div>
-                    <div class="trait" data-pct="65" data-color="#6366f1">
-                        <div class="trait-header">
-                            <span class="trait-name">Tactics</span>
-                            <span class="trait-value">65% <strong>Judging</strong></span>
-                        </div>
-                        <div class="trait-bar-track">
-                            <div class="trait-bar-fill" style="--trait-color: #6366f1;"></div>
-                        </div>
-                        <div class="trait-poles">
-                            <span class="trait-pole active">Judging</span>
-                            <span class="trait-pole">Prospecting</span>
-                        </div>
-                        <p class="trait-context">Structured, decisive, and deadline-driven. Cross-institutional programmes, Docker-based HPC environments, and competition-ready student teams don't materialise without someone who plans and follows through.</p>
-                    </div>
-                    <div class="trait" data-pct="75" data-color="#ef4444">
-                        <div class="trait-header">
-                            <span class="trait-name">Identity</span>
-                            <span class="trait-value">75% <strong>Assertive</strong></span>
-                        </div>
-                        <div class="trait-bar-track">
-                            <div class="trait-bar-fill" style="--trait-color: #ef4444;"></div>
-                        </div>
-                        <div class="trait-poles">
-                            <span class="trait-pole active">Assertive</span>
-                            <span class="trait-pole">Turbulent</span>
-                        </div>
-                        <p class="trait-context">Confident under uncertainty. Building AI workflows in a field that didn't have them, supervising teams in international competitions, and shaping national data science strategy all require backing your own judgement.</p>
-                    </div>
-                </div>
-            </div>
-
-            <div class="beyond-grid reveal-stagger">
-                <div class="beyond-card reveal">
-                    <div class="beyond-icon">
-                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M2 3h6a4 4 0 014 4v14a3 3 0 00-3-3H2z"></path><path d="M22 3h-6a4 4 0 00-4 4v14a3 3 0 013-3h7z"></path></svg>
-                    </div>
-                    <h3>Reading</h3>
-                    <p>
-                        I'm always in the middle of something - from popular science and biographies to
-                        leadership books and AI. A few favourites: <em>Factfulness</em> by Hans Rosling, and
-                        <em>Atomic Habits</em> by James Clear.
-                    </p>
-                    <a href="https://www.goodreads.com/user/show/160399467-jacob-hansen" target="_blank" rel="noopener" class="beyond-link">
-                        See what I'm reading on Goodreads →
-                    </a>
-                </div>
-
-                <div class="beyond-card reveal">
-                    <div class="beyond-icon">
-                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M9 18V5l12-2v13"></path><circle cx="6" cy="18" r="3"></circle><circle cx="18" cy="16" r="3"></circle></svg>
-                    </div>
-                    <h3>Music</h3>
-                    <p>
-                        Music is how I recharge. Whether it's discovering new artists, getting lost in a
-                        playlist while coding, or experiencing live concerts through a camera lens -
-                        it's a constant companion.
-                    </p>
-                </div>
-
-                <div class="beyond-card reveal">
-                    <div class="beyond-icon">
-                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"></circle><path d="M12 6v6l4 2"></path></svg>
-                    </div>
-                    <h3>Running</h3>
-                    <p>
-                        Running taught me that small, consistent efforts compound into something remarkable.
-                        One kilometre at a time, one day at a time. The same philosophy applies to science,
-                        teaching, and building anything meaningful.
-                    </p>
-                </div>
-
-                <div class="beyond-card reveal">
-                    <div class="beyond-icon">
-                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M23 19a2 2 0 01-2 2H3a2 2 0 01-2-2V8a2 2 0 012-2h4l2-3h6l2 3h4a2 2 0 012 2z"></path><circle cx="12" cy="13" r="4"></circle></svg>
-                    </div>
-                    <h3>Photography</h3>
-                    <p>
-                        Self-taught since 2013, capturing concerts, science events, and life in between.
-                        Published by UNICEF, Danmarks Radio, TV2, and Berlingske. Photography taught me
-                        to see the story before it unfolds - a skill that transfers directly to data.
-                    </p>
-                    <a href="https://jacobfh.com" target="_blank" rel="noopener" class="beyond-link">
-                        See my portfolio at jacobfh.com →
-                    </a>
-                </div>
-
-                <div class="beyond-card reveal">
-                    <div class="beyond-icon">
-                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M17 21v-2a4 4 0 00-4-4H5a4 4 0 00-4 4v2"></path><circle cx="9" cy="7" r="4"></circle><path d="M23 21v-2a4 4 0 00-3-3.87"></path><path d="M16 3.13a4 4 0 010 7.75"></path></svg>
-                    </div>
-                    <h3>Scouting &amp; Leadership</h3>
-                    <p>
-                        More than 20 years in the Danish scouting movement shaped how I think about leadership:
-                        it's about enabling others, not directing them. That principle carries into everything
-                        I do - from mentoring students to guiding organisations.
-                    </p>
-                </div>
-            </div>
-        </div>
-    </section>
-
-    <!-- Skills Section -->
-    <section class="section skills" id="skills">
-        <div class="container">
-            <h2 class="section-title reveal">Skills &amp; Expertise</h2>
-            <div class="skills-grid reveal-stagger">
-                <div class="skill-category reveal">
-                    <div class="skill-icon">
-                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="16 18 22 12 16 6"></polyline><polyline points="8 6 2 12 8 18"></polyline></svg>
-                    </div>
-                    <h3>Programming &amp; Tools</h3>
-                    <div class="skill-tags">
-                        <span class="skill-tag">R</span>
-                        <span class="skill-tag">Python</span>
-                        <span class="skill-tag">Bash</span>
-                        <span class="skill-tag">Linux</span>
-                        <span class="skill-tag">Git</span>
-                        <span class="skill-tag">Docker</span>
-                        <span class="skill-tag">DuckDB</span>
-                        <span class="skill-tag">HPC / UCloud</span>
-                    </div>
-                </div>
-
-                <div class="skill-category reveal">
-                    <div class="skill-icon">
-                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"></circle><path d="M9.09 9a3 3 0 015.83 1c0 2-3 3-3 3"></path><line x1="12" y1="17" x2="12.01" y2="17"></line></svg>
-                    </div>
-                    <h3>Bioinformatics &amp; Proteomics</h3>
-                    <div class="skill-tags">
-                        <span class="skill-tag">Proteomics</span>
-                        <span class="skill-tag">AlphaFold</span>
-                        <span class="skill-tag">ColabFold</span>
-                        <span class="skill-tag">ESMFold</span>
-                        <span class="skill-tag">VMD</span>
-                        <span class="skill-tag">Mass Spectrometry</span>
-                        <span class="skill-tag">Sequence Analysis</span>
-                        <span class="skill-tag">RNA-seq</span>
-                    </div>
-                </div>
-
-                <div class="skill-category reveal">
-                    <div class="skill-icon">
-                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 16V8a2 2 0 00-1-1.73l-7-4a2 2 0 00-2 0l-7 4A2 2 0 003 8v8a2 2 0 001 1.73l7 4a2 2 0 002 0l7-4A2 2 0 0021 16z"></path><polyline points="3.27 6.96 12 12.01 20.73 6.96"></polyline><line x1="12" y1="22.08" x2="12" y2="12"></line></svg>
-                    </div>
-                    <h3>Data Science &amp; AI</h3>
-                    <div class="skill-tags">
-                        <span class="skill-tag">Machine Learning</span>
-                        <span class="skill-tag">Statistical Analysis</span>
-                        <span class="skill-tag">Data Visualization</span>
-                        <span class="skill-tag">LLM Workflows</span>
-                        <span class="skill-tag">ChatGPT / Claude / Gemini</span>
-                        <span class="skill-tag">R Markdown</span>
-                    </div>
-                </div>
-
-                <div class="skill-category reveal">
-                    <div class="skill-icon">
-                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M17 21v-2a4 4 0 00-4-4H5a4 4 0 00-4 4v2"></path><circle cx="9" cy="7" r="4"></circle><path d="M23 21v-2a4 4 0 00-3-3.87"></path><path d="M16 3.13a4 4 0 010 7.75"></path></svg>
-                    </div>
-                    <h3>Leadership &amp; Teaching</h3>
-                    <div class="skill-tags">
-                        <span class="skill-tag">Curriculum Design</span>
-                        <span class="skill-tag">BSc/MSc/PhD Teaching</span>
-                        <span class="skill-tag">Mentorship</span>
-                        <span class="skill-tag">Project Management</span>
-                        <span class="skill-tag">Workshop Facilitation</span>
-                        <span class="skill-tag">Science Outreach</span>
-                        <span class="skill-tag">Community Building</span>
-                    </div>
-                </div>
-            </div>
-        </div>
-    </section>
-
-    <!-- Molecular Viewer Section -->
-    <section class="section molecule-section" id="molecule">
-        <div class="container">
-            <h2 class="section-title reveal">Molecular Playground</h2>
-            <p class="section-subtitle reveal">
-                From nuclear receptors to GPCRs and transcription factors - explore the 3D structures
-                behind my research. These are the kinds of targets I work with using AlphaFold,
-                ColabFold, and molecular visualization tools.
-            </p>
-            <div class="molecule-wrapper reveal">
-                <div class="molecule-viewer-container">
-                    <div id="mol-viewer" class="mol-viewer"></div>
-                    <div class="mol-controls">
-                        <div class="mol-controls-row">
-                            <button class="mol-btn active" data-style="cartoon" aria-label="Cartoon view">
-                                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2z"></path><path d="M8 12s1.5 2 4 2 4-2 4-2"></path></svg>
-                                Cartoon
-                            </button>
-                            <button class="mol-btn" data-style="stick" aria-label="Stick view">
-                                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="4" y1="20" x2="20" y2="4"></line><line x1="4" y1="4" x2="20" y2="20"></line></svg>
-                                Stick
-                            </button>
-                            <button class="mol-btn" data-style="sphere" aria-label="Sphere view">
-                                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"></circle><ellipse cx="12" cy="12" rx="10" ry="4"></ellipse></svg>
-                                Sphere
-                            </button>
-                            <button class="mol-btn" data-style="surface" aria-label="Surface view">
-                                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 12c0-4.97 4.03-9 9-9s9 4.03 9 9-4.03 9-9 9"></path><path d="M3 12c0 2.21 4.03 4 9 4s9-1.79 9-4"></path></svg>
-                                Surface
-                            </button>
-                        </div>
-                        <div class="mol-controls-row">
-                            <button class="mol-btn mol-btn-spin active" data-action="spin" aria-label="Toggle spin">
-                                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 12a9 9 0 11-6.2-8.56"></path><polyline points="21 3 21 9 15 9"></polyline></svg>
-                                Spin
-                            </button>
-                            <select class="mol-select" id="mol-protein-select" aria-label="Select protein">
-                                <option value="1PRG">PPAR&#947; - Human (1PRG)</option>
-                                <option value="2RH1">&#946;2-Adrenergic Receptor (2RH1)</option>
-                                <option value="6CMO">GLP-1 Receptor (6CMO)</option>
-                                <option value="1TSR">p53 &#215; DNA (1TSR)</option>
-                                <option value="1AAY">Zif268 Zinc Finger &#215; DNA (1AAY)</option>
-                            </select>
-                        </div>
-                    </div>
-                </div>
-                <div class="molecule-info">
-                    <div class="mol-info-card">
-                        <h3 id="mol-title">PPAR&#947; (Human)</h3>
-                        <p class="mol-pdb-id">PDB: <span id="mol-pdb-code">1PRG</span></p>
-                        <p id="mol-description" class="mol-description">
-                            Peroxisome proliferator-activated receptor gamma - a nuclear receptor and master
-                            regulator of adipogenesis and glucose metabolism. This structure shows the
-                            ligand-binding domain bound to rosiglitazone, a thiazolidinedione antidiabetic
-                            drug. Central to my BSc thesis on genome-wide PPAR&#947; analysis.
-                        </p>
-                        <div class="mol-meta">
-                            <div class="mol-meta-item">
-                                <span class="mol-meta-label">Residues</span>
-                                <span class="mol-meta-value" id="mol-residues">272</span>
-                            </div>
-                            <div class="mol-meta-item">
-                                <span class="mol-meta-label">Method</span>
-                                <span class="mol-meta-value" id="mol-method">X-ray</span>
-                            </div>
-                            <div class="mol-meta-item">
-                                <span class="mol-meta-label">Resolution</span>
-                                <span class="mol-meta-value" id="mol-resolution">2.3 &#197;</span>
-                            </div>
-                        </div>
-                    </div>
-                    <p class="mol-hint">
-                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" style="width:14px;height:14px;vertical-align:middle"><path d="M15 15l-2 5L9 9l11 4-5 2zm0 0l5 5"></path></svg>
-                        Drag to rotate &middot; Scroll to zoom &middot; Right-drag to pan
-                    </p>
-                </div>
-            </div>
-        </div>
-    </section>
-
-    <!-- Projects Section -->
-    <section class="section projects" id="projects">
-        <div class="container">
-            <h2 class="section-title reveal">Things I've Built</h2>
-            <div class="projects-grid reveal-stagger">
-                <div class="project-card reveal">
-                    <div class="project-header">
-                        <svg class="project-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 19a2 2 0 01-2 2H4a2 2 0 01-2-2V5a2 2 0 012-2h5l2 3h9a2 2 0 012 2z"></path></svg>
-                        <a href="https://github.com/jacobfh1/proteomics-sandbox" target="_blank" rel="noopener" class="project-link" aria-label="View on GitHub">
-                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M18 13v6a2 2 0 01-2 2H5a2 2 0 01-2-2V8a2 2 0 012-2h6"></path><polyline points="15 3 21 3 21 9"></polyline><line x1="10" y1="14" x2="21" y2="3"></line></svg>
-                        </a>
-                    </div>
-                    <h3>Proteomics Sandbox</h3>
-                    <p>Educational proteomics tools for biomedical researchers, deployed on UCloud HPC as part of the national Health Data Science Sandbox.</p>
-                    <div class="project-tags">
-                        <span>Jupyter</span>
-                        <span>Proteomics</span>
-                        <span>Docker</span>
-                    </div>
-                </div>
-
-                <div class="project-card reveal">
-                    <div class="project-header">
-                        <svg class="project-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 19a2 2 0 01-2 2H4a2 2 0 01-2-2V5a2 2 0 012-2h5l2 3h9a2 2 0 012 2z"></path></svg>
-                        <a href="https://github.com/jacobfh1/AlphaFold_Workshop" target="_blank" rel="noopener" class="project-link" aria-label="View on GitHub">
-                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M18 13v6a2 2 0 01-2 2H5a2 2 0 01-2-2V8a2 2 0 012-2h6"></path><polyline points="15 3 21 3 21 9"></polyline><line x1="10" y1="14" x2="21" y2="3"></line></svg>
-                        </a>
-                    </div>
-                    <h3>AlphaFold Workshop</h3>
-                    <p>Hands-on protein folding prediction with AlphaFold2 and MMseqs2, designed as a learning resource for students and researchers.</p>
-                    <div class="project-tags">
-                        <span>Jupyter</span>
-                        <span>AlphaFold</span>
-                        <span>Protein Structure</span>
-                    </div>
-                </div>
-
-                <div class="project-card reveal">
-                    <div class="project-header">
-                        <svg class="project-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 19a2 2 0 01-2 2H4a2 2 0 01-2-2V5a2 2 0 012-2h5l2 3h9a2 2 0 012 2z"></path></svg>
-                        <a href="https://github.com/jacobfh1/fasta-parser" target="_blank" rel="noopener" class="project-link" aria-label="View on GitHub">
-                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M18 13v6a2 2 0 01-2 2H5a2 2 0 01-2-2V8a2 2 0 012-2h6"></path><polyline points="15 3 21 3 21 9"></polyline><line x1="10" y1="14" x2="21" y2="3"></line></svg>
-                        </a>
-                    </div>
-                    <h3>FASTA Parser</h3>
-                    <p>Python tool for sequence analysis and TSV output of DNA or protein sequences.</p>
-                    <div class="project-tags">
-                        <span>Python</span>
-                        <span>Bioinformatics</span>
-                        <span>CLI</span>
-                    </div>
-                </div>
-
-                <div class="project-card reveal">
-                    <div class="project-header">
-                        <svg class="project-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 19a2 2 0 01-2 2H4a2 2 0 01-2-2V5a2 2 0 012-2h5l2 3h9a2 2 0 012 2z"></path></svg>
-                        <a href="https://github.com/jacobfh1/Photo-Batch-Downscaler" target="_blank" rel="noopener" class="project-link" aria-label="View on GitHub">
-                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M18 13v6a2 2 0 01-2 2H5a2 2 0 01-2-2V8a2 2 0 012-2h6"></path><polyline points="15 3 21 3 21 9"></polyline><line x1="10" y1="14" x2="21" y2="3"></line></svg>
-                        </a>
-                    </div>
-                    <h3>Photo Batch Downscaler</h3>
-                    <p>GUI app for batch image resizing, built to streamline photography workflows.</p>
-                    <div class="project-tags">
-                        <span>Python</span>
-                        <span>GUI</span>
-                        <span>Photography</span>
-                    </div>
-                </div>
-
-                <div class="project-card reveal">
-                    <div class="project-header">
-                        <svg class="project-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 19a2 2 0 01-2 2H4a2 2 0 01-2-2V5a2 2 0 012-2h5l2 3h9a2 2 0 012 2z"></path></svg>
-                        <a href="https://github.com/jacobfh1/ftp_directory_size" target="_blank" rel="noopener" class="project-link" aria-label="View on GitHub">
-                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M18 13v6a2 2 0 01-2 2H5a2 2 0 01-2-2V8a2 2 0 012-2h6"></path><polyline points="15 3 21 3 21 9"></polyline><line x1="10" y1="14" x2="21" y2="3"></line></svg>
-                        </a>
-                    </div>
-                    <h3>FTP Directory Size</h3>
-                    <p>Python script to calculate directory and file sizes by type on an FTP server.</p>
-                    <div class="project-tags">
-                        <span>Python</span>
-                        <span>FTP</span>
-                        <span>DevOps</span>
-                    </div>
-                </div>
-
-                <div class="project-card reveal">
-                    <div class="project-header">
-                        <svg class="project-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 19a2 2 0 01-2 2H4a2 2 0 01-2-2V5a2 2 0 012-2h5l2 3h9a2 2 0 012 2z"></path></svg>
-                        <a href="https://github.com/jacobfh1/FileOrganizerTool" target="_blank" rel="noopener" class="project-link" aria-label="View on GitHub">
-                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M18 13v6a2 2 0 01-2 2H5a2 2 0 01-2-2V8a2 2 0 012-2h6"></path><polyline points="15 3 21 3 21 9"></polyline><line x1="10" y1="14" x2="21" y2="3"></line></svg>
-                        </a>
-                    </div>
-                    <h3>File Organizer Tool</h3>
-                    <p>Shell utility for searching, copying, and unzipping files based on pattern matching.</p>
-                    <div class="project-tags">
-                        <span>Shell</span>
-                        <span>Automation</span>
-                        <span>Utility</span>
-                    </div>
-                </div>
-            </div>
-        </div>
-    </section>
-
-    <!-- Work With Me Section -->
-    <section class="section work-with-me" id="work-with-me">
-        <div class="container">
-            <h2 class="section-title reveal">How Can I Help?</h2>
-            <p class="section-subtitle reveal">
-                Whether you're a researcher, an educator, or an organisation - there's a specific way I can add value.
-                Pick what resonates.
-            </p>
-            <div class="wwm-grid reveal-stagger">
-
-                <div class="wwm-card reveal">
-                    <div class="wwm-icon">
-                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M9 3H5a2 2 0 00-2 2v4m6-6h10a2 2 0 012 2v4M9 3v18m0 0h10a2 2 0 002-2v-4M9 21H5a2 2 0 01-2-2v-4m0 0h18"></path></svg>
-                    </div>
-                    <div class="wwm-tag">For Researchers</div>
-                    <h3>Build your AI pipeline</h3>
-                    <p>
-                        You have biological data and a question. I help you design and implement the computational
-                        workflow - from proteomics and structure prediction to LLM-assisted analysis - so your
-                        science moves faster.
-                    </p>
-                    <ul class="wwm-list">
-                        <li>AI workflow development</li>
-                        <li>Protein structure prediction</li>
-                        <li>Proteomics &amp; omics data analysis</li>
-                        <li>HPC environment setup</li>
+                    <div class="disc" aria-hidden="true"></div>
+                    <ul class="disc-legend">
+                        <li><i class="d"></i>Dominance <b>19%</b></li>
+                        <li><i class="i"></i>Influence <b>50%</b></li>
+                        <li><i class="s"></i>Steadiness <b>24%</b></li>
+                        <li><i class="c"></i>Compliance <b>7%</b></li>
                     </ul>
-                    <a href="#contact" class="btn btn-primary wwm-cta">Let's build it</a>
-                </div>
+                </article>
 
-                <div class="wwm-card reveal wwm-card--featured">
-                    <div class="wwm-icon">
-                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M2 3h6a4 4 0 014 4v14a3 3 0 00-3-3H2z"></path><path d="M22 3h-6a4 4 0 00-4 4v14a3 3 0 013-3h7z"></path></svg>
-                    </div>
-                    <div class="wwm-tag">For Educators</div>
-                    <h3>Design a curriculum or workshop</h3>
+                <article class="card">
+                    <p class="card-kicker">Enneagram</p>
+                    <h3>Type 7 <span>The Enthusiast</span></h3>
                     <p>
-                        From a single hands-on workshop to a full semester course - I design learning experiences
-                        that make data science and AI accessible to life science students and clinicians, without
-                        losing scientific rigour.
+                        I have a soft spot for new tools. When I first came across generative AI,
+                        I couldn’t wait to try it.
                     </p>
-                    <ul class="wwm-list">
-                        <li>BSc / MSc / PhD course design</li>
-                        <li>AI &amp; bioinformatics workshops</li>
-                        <li>Teaching portfolio &amp; pedagogy</li>
-                        <li>iGEM supervision &amp; mentorship</li>
-                    </ul>
-                    <a href="#contact" class="btn btn-primary wwm-cta">Start the conversation</a>
-                </div>
-
-                <div class="wwm-card reveal">
-                    <div class="wwm-icon">
-                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 16V8a2 2 0 00-1-1.73l-7-4a2 2 0 00-2 0l-7 4A2 2 0 003 8v8a2 2 0 001 1.73l7 4a2 2 0 002 0l7-4A2 2 0 0021 16z"></path><polyline points="3.27 6.96 12 12.01 20.73 6.96"></polyline><line x1="12" y1="22.08" x2="12" y2="12"></line></svg>
-                    </div>
-                    <div class="wwm-tag">For Organisations</div>
-                    <h3>Translate AI into your strategy</h3>
-                    <p>
-                        You know AI matters for drug discovery and pharmaceutical R&amp;D - but bridging the gap
-                        between hype and implementation is hard. I help organisations build the internal capability
-                        and strategic clarity to make it real.
-                    </p>
-                    <ul class="wwm-list">
-                        <li>Data science strategy &amp; roadmapping</li>
-                        <li>AI literacy for life science teams</li>
-                        <li>Academia–industry collaboration</li>
-                        <li>Cross-institutional programme design</li>
-                    </ul>
-                    <a href="#contact" class="btn btn-primary wwm-cta">Book a call</a>
-                </div>
-
+                    <svg class="enneagram" aria-hidden="true" viewBox="0 0 120 120" stroke="currentColor" stroke-width="1.7" fill="none">
+                        <circle class="trace" pathLength="1" cx="60" cy="60" r="48"/>
+                        <path class="trace" pathLength="1" d="M60 12 101.57 84H18.43ZM90.85 23.23 76.42 105.11 107.27 51.66 29.15 23.23 43.58 105.11 12.73 51.66Z"/>
+                        <circle class="ennea-dot" fill="var(--accent)" cx="12.73" cy="51.66" r="8"/>
+                    </svg>
+                    <a class="more" href="https://www.enneagraminstitute.com/type-7/" target="_blank" rel="noopener">About Type 7 <svg class="icon" aria-hidden="true"><use href="#out"/></svg></a>
+                </article>
             </div>
-        </div>
-    </section>
+        </section>
 
-    <!-- Contact Section -->
-    <section class="section contact" id="contact">
-        <div class="container">
-            <h2 class="section-title reveal">Let's Talk</h2>
-            <div class="contact-content">
-                <div class="contact-text reveal">
-                    <p>
-                        Whether you want to collaborate on data science education, explore AI for your research,
-                        or just swap book recommendations - I'd love to hear from you.
-                    </p>
-                    <div class="contact-links">
-                        <a href="mailto:Jacobfh95@gmail.com" class="contact-item">
-                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"></path><polyline points="22,6 12,13 2,6"></polyline></svg>
-                            <span>Jacobfh95@gmail.com</span>
-                        </a>
-                        <a href="https://linkedin.com/in/jacobfh" target="_blank" rel="noopener" class="contact-item">
-                            <svg viewBox="0 0 24 24" fill="currentColor"><path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433a2.062 2.062 0 01-2.063-2.065 2.064 2.064 0 112.063 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z"></path></svg>
-                            <span>linkedin.com/in/jacobfh</span>
-                        </a>
-                        <a href="https://github.com/jacobfh1" target="_blank" rel="noopener" class="contact-item">
-                            <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 0C5.37 0 0 5.37 0 12c0 5.31 3.435 9.795 8.205 11.385.6.105.825-.255.825-.57 0-.285-.015-1.23-.015-2.235-3.015.555-3.795-.735-4.035-1.41-.135-.345-.72-1.41-1.23-1.695-.42-.225-1.02-.78-.015-.795.945-.015 1.62.87 1.845 1.23 1.08 1.815 2.805 1.305 3.495.99.105-.78.42-1.305.765-1.605-2.67-.3-5.46-1.335-5.46-5.925 0-1.305.465-2.385 1.23-3.225-.12-.3-.54-1.53.12-3.18 0 0 1.005-.315 3.3 1.23.96-.27 1.98-.405 3-.405s2.04.135 3 .405c2.295-1.56 3.3-1.23 3.3-1.23.66 1.65.24 2.88.12 3.18.765.84 1.23 1.905 1.23 3.225 0 4.605-2.805 5.625-5.475 5.925.435.375.81 1.095.81 2.22 0 1.605-.015 2.895-.015 3.3 0 .315.225.69.825.57A12.02 12.02 0 0024 12c0-6.63-5.37-12-12-12z"></path></svg>
-                            <span>github.com/jacobfh1</span>
-                        </a>
-                        <a href="https://instagram.com/jacobfh" target="_blank" rel="noopener" class="contact-item">
-                            <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zM12 0C8.741 0 8.333.014 7.053.072 2.695.272.273 2.69.073 7.052.014 8.333 0 8.741 0 12c0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98C8.333 23.986 8.741 24 12 24c3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98C15.668.014 15.259 0 12 0zm0 5.838a6.162 6.162 0 100 12.324 6.162 6.162 0 000-12.324zM12 16a4 4 0 110-8 4 4 0 010 8zm6.406-11.845a1.44 1.44 0 100 2.881 1.44 1.44 0 000-2.881z"></path></svg>
-                            <span>instagram.com/jacobfh</span>
-                        </a>
-                    </div>
-                </div>
-                <form class="contact-form reveal" id="contact-form" action="https://formspree.io/f/mbdpazyr" method="POST">
-                    <div class="form-group">
-                        <input type="text" name="name" id="name" required="" placeholder=" ">
-                        <label for="name">Your Name</label>
-                    </div>
-                    <div class="form-group">
-                        <input type="email" name="email" id="email" required="" placeholder=" ">
-                        <label for="email">Your Email</label>
-                    </div>
-                    <div class="form-group">
-                        <textarea name="message" id="message" rows="5" required="" placeholder=" "></textarea>
-                        <label for="message">Your Message</label>
-                    </div>
-                    <button type="submit" class="btn btn-primary btn-submit">
-                        <span>Send Message</span>
-                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="22" y1="2" x2="11" y2="13"></line><polygon points="22 2 15 22 11 13 2 9 22 2"></polygon></svg>
-                    </button>
-                </form>
+        <section class="block" id="trust">
+            <h2 class="illustrated">
+                <svg class="sketch people" viewBox="0 0 56 52" aria-hidden="true">
+                    <path class="ink" pathLength="1" d="M20 17c0-11 14-11 14-2 1 10-13 12-14 2ZM14 43c0-19 26-22 26-1M7 24c-1-8 10-9 9-1 1 6-9 8-9 1Zm-4 16q1-9 11-8m26-10c1-8 11-6 10 1 0 7-11 7-10-1Zm1 10q11-1 12 8"/>
+                    <path class="signal" d="m14 11-3-4m28 4 4-5"/>
+                </svg>
+                Community
+            </h2>
+            <div>
+                <p id="scouting">
+                    I joined the Scouts in 2005.
+                    I’ve led my local scout group and now educate young leaders.
+                    Whether we’re planning a scout activity or setting priorities on a board,
+                    I want everyone to have a say.
+                </p>
+                <details>
+                    <summary>My positions of trust <svg class="icon" aria-hidden="true" viewBox="0 0 24 24"><path d="M5 9l7 7 7-7"/></svg></summary>
+                    <ol class="list" aria-label="Current and previous positions of trust">
+                        <li>
+                            <span class="when">Jan 2025 – Present</span>
+                            <div>
+                                <h3>Member, Sustainable Leadership (<span lang="da">Bæredygtig Ledelse</span>)</h3>
+                                <p class="where">IDA – The Danish Society of Engineers</p>
+                                <p>We discuss how leaders can make sustainability part of both long-term planning and everyday decisions.</p>
+                            </div>
+                        </li>
+                        <li>
+                            <span class="when">2024 – Present</span>
+                            <div>
+                                <h3>Member, Young Academy Panel</h3>
+                                <p class="where">Danish Data Science Academy (DDSA)</p>
+                                <p>I bring the perspective of early-career researchers to discussions about DDSA’s plans. I’ve also been a judge at the Danish Championship in AI (DM i AI).</p>
+                            </div>
+                        </li>
+                        <li>
+                            <span class="when">2005 – Present</span>
+                            <div>
+                                <h3>Scouting and youth leadership</h3>
+                                <p class="where">KFUM-Spejderne (YMCA Scouts Denmark)</p>
+                                <p>Since 2018, I’ve taught scouts aged 17–21 on the Youth Leader Course (<a lang="da" href="https://kursushaandbog.kfumspejderne.dk/n%C3%A5r-din-spejder-har-v%C3%A6ret-p%C3%A5-kursus/ulk" target="_blank" rel="noopener">UngdomsLederKursus, ULK</a>). As group leader in Åkilde from 2015 to 2017, I looked after our leaders’ wellbeing and was the group’s point of contact with the national organisation.</p>
+                            </div>
+                        </li>
+                        <li>
+                            <span class="when">2023 – 2024</span>
+                            <div>
+                                <h3>Supervisor, iGEM team</h3>
+                                <p class="where">University of Southern Denmark (SDU)</p>
+                                <p>I helped students lead their teams and manage their projects. We talked about the ethical questions their work raised and how it might affect others. The teams won gold in 2023 and silver in 2024.</p>
+                            </div>
+                        </li>
+                        <li>
+                            <span class="when">2018 – 2022</span>
+                            <div>
+                                <h3>Student representative, Joint Board of Representatives</h3>
+                                <p class="where">University of Southern Denmark</p>
+                                <p>I shared students’ views as the board reviewed the university’s work and plans for the future.</p>
+                            </div>
+                        </li>
+                        <li>
+                            <span class="when">2018 – 2022</span>
+                            <div>
+                                <h3>Student representative, Teaching Committee</h3>
+                                <p class="where">Department of Biochemistry and Molecular Biology, SDU</p>
+                                <p>I reviewed cases before they went to the study board and suggested changes to courses and the rules for our degree programmes.</p>
+                            </div>
+                        </li>
+                        <li>
+                            <span class="when">2018 – 2019</span>
+                            <div>
+                                <h3>Deputy board member</h3>
+                                <p class="where">Syddanske Studerende</p>
+                                <p>I helped decide how the organisation would represent students across SDU.</p>
+                            </div>
+                        </li>
+                        <li>
+                            <span class="when">2017 – 2020</span>
+                            <div>
+                                <h3>Board member and chair (2018–2020)</h3>
+                                <p class="where">Cellebiologisk Forening Odense (CFO)</p>
+                                <p>I was elected to the board in my first semester and became chair the following year. Together, we set the association’s priorities.</p>
+                            </div>
+                        </li>
+                        <li>
+                            <span class="when">2015 – 2016</span>
+                            <div>
+                                <h3>Co-founder and member, Youth Council</h3>
+                                <p class="where">Svendborg Municipality</p>
+                                <p>After an open town meeting for children and young people, I helped shape Svendborg’s youth strategy.</p>
+                            </div>
+                        </li>
+                        <li id="rusk">
+                            <span class="when">2014 – 2016</span>
+                            <div>
+                                <h3>Chair of RUSK</h3>
+                                <p class="where">Svendborg Gymnasium &amp; HF</p>
+                                <p>We worked with others in Svendborg to prevent substance misuse among upper secondary school students.</p>
+                            </div>
+                        </li>
+                        <li id="student-council">
+                            <span class="when">2013 – 2015</span>
+                            <div>
+                                <h3>Chair of the student council</h3>
+                                <p class="where">Svendborg Gymnasium &amp; HF · 1,200+ students</p>
+                                <p>I chaired the council from my first year into my third. No student at the school had done that before.</p>
+                            </div>
+                        </li>
+                    </ol>
+                </details>
             </div>
-        </div>
-    </section>
+        </section>
 
-    <!-- Footer -->
-    <footer class="footer">
-        <div class="container">
-            <div class="footer-content">
-                <p>© 2026 Jacob Fredegaard Hansen. Built with curiosity and code.</p>
-                <div class="footer-links">
-                    <a href="https://github.com/jacobfh1" target="_blank" rel="noopener">GitHub</a>
-                    <a href="https://linkedin.com/in/jacobfh" target="_blank" rel="noopener">LinkedIn</a>
-                    <a href="https://instagram.com/jacobfh" target="_blank" rel="noopener">Instagram</a>
+    </main>
+
+    <footer id="contact">
+        <div class="wrap">
+            <div class="block">
+                <h2 class="illustrated">
+                    <svg class="sketch mail" viewBox="0 0 56 52" aria-hidden="true">
+                        <g transform="rotate(-9 30 25)"><path class="ink" pathLength="1" d="M13 16q0-3 3-3l33-1q3 0 3 3l-1 22q0 3-3 3l-33 1q-3 0-3-4l1-21Z"/>
+                        <path class="letter" d="M14 15 32 29 51 14M14 39l12-14m12 0 12 13"/></g>
+                        <path class="signal" d="M3 19h4M1 27h6M5 35h3"/>
+                    </svg>
+                    Get in touch
+                </h2>
+                <div>
+                    <p>If you have a question, a project in mind or a <a href="#open-to">role to discuss</a>, I would be happy to hear from you.</p>
+                    <a class="email" href="mailto:jacobfh95@gmail.com">jacobfh95@gmail.com <svg class="icon" aria-hidden="true"><use href="#out"/></svg></a>
+                    <div class="aside">
+                        <a class="more" href="https://linkedin.com/in/jacobfh" target="_blank" rel="noopener">LinkedIn <svg class="icon" aria-hidden="true"><use href="#out"/></svg></a>
+                        <a class="more" href="https://github.com/jacobfh1" target="_blank" rel="noopener">GitHub <svg class="icon" aria-hidden="true"><use href="#out"/></svg></a>
+                        <a class="more" href="https://jacobfh.com" target="_blank" rel="noopener">Photography <svg class="icon" aria-hidden="true"><use href="#out"/></svg></a>
+                    </div>
                 </div>
+            </div>
+            <div class="bottom">
+                <p>© 2026 Jacob Fredegaard Hansen</p>
+                <a class="more" href="#top">Back to top <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21V3m-7 7 7-7 7 7"/></svg></a>
             </div>
         </div>
     </footer>
-
-    <!-- Back to Top Button -->
-    <button class="back-to-top" id="back-to-top" aria-label="Back to top">
-        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="18 15 12 9 6 15"></polyline></svg>
-    </button>
-
-    <script src="js/main.js"></script>
 </body>
 </html>

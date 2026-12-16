@@ -1,11 +1,11 @@
 {
     "name": "Jacob Fredegaard Hansen",
     "short_name": "JFH",
-    "description": "Bioinformatician and Data Science Specialist — computational protein design, drug discovery, and AI-driven pharmaceutical research.",
+    "description": "I give talks, run workshops and moderate panels on AI in the life sciences. I help people build AI literacy and practical skills in pharmaceutical data science.",
     "start_url": "/",
     "display": "standalone",
-    "background_color": "#0a0f1c",
-    "theme_color": "#E8714A",
+    "background_color": "#fafaf8",
+    "theme_color": "#26c3ac",
     "icons": [
         {
             "src": "assets/favicon.svg",
