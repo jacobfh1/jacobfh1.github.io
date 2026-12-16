@@ -5,12 +5,28 @@
     "start_url": "/",
     "display": "standalone",
     "background_color": "#fafaf8",
-    "theme_color": "#26c3ac",
+    "theme_color": "#fafaf8",
     "icons": [
         {
-            "src": "assets/favicon.svg",
+            "src": "/assets/favicon.svg?v=2",
             "type": "image/svg+xml",
             "sizes": "any"
+        },
+        {
+            "src": "/assets/icon-192.png",
+            "type": "image/png",
+            "sizes": "192x192"
+        },
+        {
+            "src": "/assets/icon-512.png",
+            "type": "image/png",
+            "sizes": "512x512"
+        },
+        {
+            "src": "/assets/icon-maskable-512.png",
+            "type": "image/png",
+            "sizes": "512x512",
+            "purpose": "maskable"
         }
     ]
 }
